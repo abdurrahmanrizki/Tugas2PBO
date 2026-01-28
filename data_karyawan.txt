@@ -1,0 +1,10 @@
+================================
+NIK        : 3181941808991001
+Nama       : Rizki
+TTL        : Jakarta 18081999
+JK         : Pria
+Telepon    : 083808119570
+Status     : Menikah
+Alamat     : Jl. Kwitang		
+Alamat 1   : abdurrahmanrizki@gmail.com
+Alamat 2   : abdurrahmanrizki18@gmail.com
